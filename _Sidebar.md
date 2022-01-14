@@ -8,3 +8,4 @@
 * [Lesson 7](Lesson-7)
 * [Lesson 8](Lesson-8)
 * [Lesson 9](Lesson-9)
+* [Transcending Activities](Transcending-Activities)
