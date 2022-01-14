@@ -11,7 +11,9 @@
 * Actually wants to know what micro controllers, board computers, etc. are
 
 ### Stijn
-* can be filled in by stijn
+* 2.5 years ago is the last time I had to make a physical prototype. I made a shower with motors, LCD and LEDs with arduino and C#. Ive also worked a bit with LEGO mindstorms for a half year (code based).
+* I feel way more familiar with Java since I have been programming in that language for the majority of the time.
+* I never worked with IoT, but I am looking forward to work with it.
 
 ## Research
 ### Domains
