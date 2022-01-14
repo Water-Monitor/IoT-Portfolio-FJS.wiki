@@ -10,7 +10,7 @@ We had to wire the light with a resister of 220 ohm (320 ohm is also possible), 
 ## Wireless light controller
 When the button (httpclient) and the light (httpserver) both worked, we could integrate them with eachother.
 ![setup](https://raw.githubusercontent.com/Water-Monitor/IoT-Portfolio-FJS/main/iot_setup_lesson3.jpeg)
-Afterwards we extended it with two buttons and two lights and had to manually wire it instead of using the buildin-components.
+Afterwards we extended it with two buttons and a light and had to manually wire it instead of using the buildin-components.
 ![picture](picture)
 
 # Johanna
