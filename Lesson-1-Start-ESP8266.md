@@ -33,7 +33,7 @@ Note from Ulrich:
 * File > Examples > ESP8266WebServer > HelloServer
 * Analyze Code
 * Add a SSID and its password
-* Go to Tool > Serial Monitor and set baud to 115200
+* Go to Tool > Serial Monitor and set baud to 115200 (or the serial that is specified in the code)
 * Use the ESP8266 reset-button and achieve an ip address
 * Put the ip address in the browser and get the message
 * Add lines from the blinking code and restart code
