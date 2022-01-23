@@ -1,4 +1,5 @@
 While playing around in Node-Red we had to setup MQTT in it as well. We learned the commands that are supported by IoTEmpowered and played around with it.
+
 ![MQTT](https://raw.githubusercontent.com/Water-Monitor/IoT-Portfolio-FJS/main/mqtt_topics_introduction.png)
 
 ## Reflection Stijn
