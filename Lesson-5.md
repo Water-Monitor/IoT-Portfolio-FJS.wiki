@@ -1,3 +1,3 @@
-Temperature sensor with Relay and door opener
+This lesson we worked on:
 
-![setup](https://raw.githubusercontent.com/Water-Monitor/IoT-Portfolio-FJS/main/temp_relay_setup.jfif)
+* [Automatic temperature based door opener](Lesson-5-Automatic-Temperature-Based-Door-Opener)
