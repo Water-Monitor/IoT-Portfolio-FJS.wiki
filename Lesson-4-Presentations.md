@@ -4,6 +4,7 @@ TODO
 ## Johanna - Presentation OneWire
 TODO
 
+## Protocols
 ### RS232
 * 2 wires, 4 wires (with power and ground)
 * +/- 15 meters
