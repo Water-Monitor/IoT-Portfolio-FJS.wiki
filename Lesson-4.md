@@ -5,3 +5,4 @@ This lesson we worked on:
 * [Introduction MQTT](Lesson-4-MQTT)
 
 ## Reflection Stijn
+TODO
