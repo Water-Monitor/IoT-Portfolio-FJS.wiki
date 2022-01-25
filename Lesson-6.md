@@ -16,4 +16,6 @@ Other example:
 > * led(led, D3, "on", "off").withIntensity(value);
 > * }
 
+I think to support something like above would be really difficult to create. Besides, the framework is meant for students to get into IoT and not specific oriented for professionals that prefer a huge amount of freedom and a huge toolkit. I think if something like this will be possible and with the neccessary documentation, that IoTEmpowered a lot of potention has not only inside the classroom, but also in the workfield. Currently I would say that IoTEmpowered only has potention in the workfield when you talk about prototyping. Since with prototyping you want to proof your concept and it does not really matter how it works in the background. The looks and functionality is what prototyping is about.
+
 TODO COMMUNICATE WITH HARDWARE OVER MQTT
