@@ -9,4 +9,6 @@ The idea was to have a:
 
 At the end only the waterpump and the LED-strip are actually created with hardware. Johanna set up the water pump. I used the water pump set up of johanna and created the program and set up of the LED-strip (we broke the set up down after the morning session, so I had to set it up again myself).
 
+TODO SCREENSHOT OF CODE NODE-RED
 TODO VIDEO
+TODO PHOTO SETUP
