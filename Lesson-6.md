@@ -13,7 +13,7 @@ A downside for me of IoTEmpowered is that it really focuses on the examples. The
 Other example:
 > * var value = motion_sensor(motion, D4).withPrecision(10).and().anotherMethod();
 > * if (value <= 100) {
-> * > led(led, D3, "on", "off").withIntensity(value);
+> * led(led, D3, "on", "off").withIntensity(value);
 > * }
 
 TODO COMMUNICATE WITH HARDWARE OVER MQTT
