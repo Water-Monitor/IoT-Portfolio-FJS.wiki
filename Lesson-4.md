@@ -12,3 +12,9 @@ The introduction of Node-Red was really nice! I love it! I have always looked do
 The only thing that was holding me back in the lesson, was the fact that I did not understand the exercise. It confused me a lot and it took me a lot of time before I finaly understood what I was supposed to do.
 
 It gives me a lot of joy when I see that a sensor (or mocked sensor or software code) reacts on another sensor by MQTT. In my opinion MQTT or messaging frameworks in general are amazing. Just messing with the consoles and sending messages on topics makes me really excited.
+
+## Reflection Fadi
+
+We learnd about the buses system prep, which was interesting, where we got to learn whats in the bluebox.
+
+Going through the Low Level Busses, was also interesting to know the speeds, lenght and wiring of some Low Level Buses. Going through the exchange formats, This was also an intresting topic were we learnt diffrent kinds of exchange formats, and wich was the most sufficent. Testing out node-red with buttons, charts , injection etc, This part was new for me, I had a bit hard time learning this and understad the logic. Its getting better. It was nice to get it to work but we did not finish the software part. Next day we worked togheter me, stijn and Johanna and solved it. I got the ide of having a If-statment to see if the input tempurture is below 30 or 10, Stijn made the codeing part and solved that. Johanna looked did build the wildcards for the software part.
