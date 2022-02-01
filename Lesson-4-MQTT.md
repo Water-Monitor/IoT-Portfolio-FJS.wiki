@@ -1,3 +1,7 @@
+While playing around in Node-Red we had to setup MQTT in it as well. We learned the commands that are supported by IoTEmpowered and played around with it.
+
+![MQTT](https://raw.githubusercontent.com/Water-Monitor/IoT-Portfolio-FJS/main/mqtt_topics_introduction.png)
+
 ## MQTT
 Allows us to publish and receive messages wia ip addresses. To get Mosquitto running, we need to enter 'iot' in the terminal. Then enter 'mqtt_broker' to run Mosquitto.
 
@@ -11,10 +15,6 @@ mqtt_pub -h 192.168.12.1 -t food -m apple
 ## Wildcards
 * adding a hashtag allows us to listen to all topics
 * + is a placeholder, everything that’s in quotation “topic/+” will be added. For example topic/one and topic/two exist. With topic/+ you will receive both.
-
-While playing around in Node-Red we had to setup MQTT in it as well. We learned the commands that are supported by IoTEmpowered and played around with it.
-
-![MQTT](https://raw.githubusercontent.com/Water-Monitor/IoT-Portfolio-FJS/main/mqtt_topics_introduction.png)
 
 ## Reflection Stijn
 I am familiar with command-line and I like it. 
