@@ -21,6 +21,15 @@ Actors and devices: This can be anything from farming equipment (a tractor, an i
 ## Nodes
 A device that has a little bit of computing power. The microcontrollers basically.
 
+## Server
+A server is a piece of computer hardware or software (computer program) that provides functionality for other programs or devices, called "clients".
+
+## Cloud
+Computing services provided over the Internet (or "cloud"), whereby shared resources, software, and information are provided to computers and other devices on demand.
+
+## Gateway
+Software or hardware that enables communication between computer networks that use different communications protocols.
+
 
 https://www.loxone.com/nlnl/producten/overzicht/
 
