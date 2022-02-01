@@ -13,8 +13,8 @@ Example:
 mqtt_pub -h 192.168.12.1 -t food -m apple
 
 ## Wildcards
-* adding a hashtag allows us to listen to all topics
-* + is a placeholder, everything that’s in quotation “topic/+” will be added. For example topic/one and topic/two exist. With topic/+ you will receive both.
+* adding a 'hashtag' allows us to listen to all topics
+* the 'plus' is a placeholder, everything that’s in quotation “topic/+” will be added. For example topic/one and topic/two exist. With topic/+ you will receive both.
 
 ## Reflection Stijn
 I am familiar with command-line and I like it. 
