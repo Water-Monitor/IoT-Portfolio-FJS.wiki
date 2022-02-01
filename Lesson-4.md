@@ -3,7 +3,7 @@ This lesson we worked on:
 * [Presentations Busses](Lesson-4-Presentations-Busses)
 * [Introduction Node Red](Lesson-4-Node-Red)
 * [Introduction MQTT](Lesson-4-MQTT)
-* [Controll a LED by a button over MQTT](Lesson-4-LED-MQTT-Controller)
+* [Simulate an AC over MQTT](Lesson-4-Simulate-an-AC)
 
 ## Reflection Stijn
 In my opinion we did not have a lot of time to do research about busses. I rather had got the information directly from Ulrich or had got more time for it. I prefer to have had it from the teacher. At the end, I did not have a lot of information and still a lot of questionmarks. Most of the presentation was based on Fadis research, since he managed to find way more information and had a way more clear understanding of it. I think if Fadi would have done it alone, he would have had exactly the same outcome, because I did almost not contribute to it. When we had to make a presentation in a couple of minutes, it became a big mess and I am definitely not proud of it.
