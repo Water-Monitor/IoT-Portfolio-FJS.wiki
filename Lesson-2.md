@@ -15,3 +15,8 @@ This lesson we worked on:
 This was an interesting topic, where we learned diffrent importaant topics in the architecture and Terminology of IoT, like the internet, cloud, servers etc and what the do. I know a bit and other where new to me.
 ### Piching and story
 This part I really liked and will benefit me alot in the future, I worked with Maltie and we built a story which I really liked. 
+
+## Reflection of Johanna
+* Back in my first semester, we had to learn how informations get sent via the internet with servers, ip adresses etc. As one might noticed, I can barely remember a thing of it, however the graph that the teacher showed us today including the cloud, edge-, fog computing and more, reminded me a lot of it. Though I am still not quite sure, what fog and edge computing really is know. A kahoot!-test to round up the topic at the end of the lesson would have been fun and might have helped remembering these kinds of terms.
+* I am not a biiiig fan of writing storys, so I am kinda glad that Stijn and I managed to write a quite pleasant one. Our story was a bit too long tough. Was as well a nice entry.
+* I was frustrated with the rebooting part, but there is noone to blame that it took us sooo many attemps with setting up the laptop. However, it might have been nice to know, that the DELL laptops were a bit "special" in terms of 'using-wifi'.
