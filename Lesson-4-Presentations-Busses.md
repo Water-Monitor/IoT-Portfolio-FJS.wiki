@@ -2,7 +2,8 @@
 TODO
 
 ## Johanna - Presentation OneWire
-TODO
+Most of the information about the OneWire is mentioned below quite well already. Looking up the information was also pretty easy, but it was only difficult to figure out, what the max. distance was.
+
 
 ## Busses
 ### RS232
