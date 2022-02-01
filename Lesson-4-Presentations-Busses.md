@@ -3,7 +3,7 @@ TODO
 
 ## Johanna - Presentation OneWire
 Most of the information about the OneWire is mentioned below quite well already. Looking up the information was also pretty easy, but it was only difficult to figure out, what the max. distance was.
-[Link to OneWire PowerPoint Presentation](https://docs.google.com/presentation/d/1-aXnD2_MTJfKOt13Iklh7_BeCSaQMvVV/edit?usp=sharing&ouid=115285639461364227240&rtpof=true&sd=true)
+* [Link to OneWire PowerPoint Presentation](https://docs.google.com/presentation/d/1-aXnD2_MTJfKOt13Iklh7_BeCSaQMvVV/edit?usp=sharing&ouid=115285639461364227240&rtpof=true&sd=true)
 
 ## Busses
 ### RS232
