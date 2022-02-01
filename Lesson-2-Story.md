@@ -1,3 +1,4 @@
+## Story Stijn and Johanna:
 Frida is 26 years old and works as an employee at a small multimedia-company. Last year she finally completed installing a smart system in her house, which can be controlled and preset from an app on her smartphone.
 
 
