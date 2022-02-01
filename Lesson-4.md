@@ -18,3 +18,10 @@ It gives me a lot of joy when I see that a sensor (or mocked sensor or software 
 We learnd about the buses system prep, which was interesting, where we got to learn whats in the bluebox.
 
 Going through the Low Level Busses, was also interesting to know the speeds, lenght and wiring of some Low Level Buses. Going through the exchange formats, This was also an intresting topic were we learnt diffrent kinds of exchange formats, and wich was the most sufficent. Testing out node-red with buttons, charts , injection etc, This part was new for me, I had a bit hard time learning this and understad the logic. Its getting better. It was nice to get it to work but we did not finish the software part. Next day we worked togheter me, stijn and Johanna and solved it. I got the ide of having a If-statment to see if the input tempurture is below 30 or 10, Stijn made the codeing part and solved that. Johanna looked did build the wildcards for the software part.
+
+## Reflection Johanna
+Eventhough we tried to speed up time with the busses, it felt more like wasting too much time on one single topic. I did learn a lot about busses though (e.g. that one-wire has actually two  wires and that iButton exists)! I am also not completely sure, were we used this knowledge in the whole module. It was a bit of sad, that this was the last lesson together with the south africans.
+
+Like the others, I enjoyed the introductions to node-red, but I am still not quite sure, how the connections works or how it is possible that we all work on the same 'flow'.
+
+MQTT seemed a bit confusing for me in the beginning as well but after a few attempts it was quite easy to use.
