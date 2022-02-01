@@ -1,5 +1,9 @@
 We had to replace the Node-Red code that we had with actual sensors: A temperature sensor, a Relay and something attached to the Relay.
 
+## Step by step...
+* Open Arduino and 
+
+
 ## Reflection Stijn
 We first all three tried to make the temperature sensor working on our own. Johanna found a library and we all started to use that one and a little bit later Johanna was able to get it working. I also got something working, but it was really inaccurate and meassuring -270 degrees. So I followed Johanna's example and continued on that.
 
