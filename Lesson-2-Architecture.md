@@ -16,7 +16,7 @@ Can work on its own without being connected to the internet.
 https://www.sciencedirect.com/topics/engineering/swarm-intelligence
 
 ## Things
-actors and devices
+Actors and devices: This can be anything from farming equipment (a tractor, an irrigation system, a drone) to the thermostat on your wall, to your “connected car,” to a freight container with a connected temperature sensor within it that sends data to a logistics coordinator.
 
 ## Nodes
 A device that has a little bit of computing power. The microcontrollers basically.
