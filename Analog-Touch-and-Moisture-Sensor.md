@@ -38,4 +38,5 @@ The moisture sensor is veeeery similar to the touch sensor. Therefore, the instr
 Now the sensor should output the moisture values. The only hard part here was the voltage divider and finding the correct sensor. I didn't manage to upload the pictures on github, so the least I could do was to publish them on Google Drive and add the links.
 
 [Picture of Analog Sensor](https://drive.google.com/file/d/1HnJdN4Zu4NPjo05RPc6U8d30s7XbUdEm/view?usp=sharing)
+
 [Picture of Moisture Sensor with voltage divider](https://drive.google.com/file/d/1HkbcXRpd-8f99-o5fVIcX87UdRdOc-88/view?usp=sharing)
