@@ -1,7 +1,7 @@
 This lesson we worked on:
 
 * [Automatic temperature based door opener](Lesson-5-Automatic-Temperature-Based-Door-Opener)
-* [Lecture Time!](Lesson-5-Lecture Time!)
+* [Lecture Time!](https://github.com/Water-Monitor/IoT-Portfolio-FJS/wiki/Lesson-5-Lecture-Time!)
 
 ## Reflection Stijn
 At first the relay did not work in our code. It worked out that I did not call the relay itself, the example did not include it either. 
