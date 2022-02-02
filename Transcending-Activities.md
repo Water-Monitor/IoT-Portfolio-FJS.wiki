@@ -8,3 +8,6 @@
 
 * We had a problem with the internet connection, we tried to find a solution and I plugged out the ethernet cable and replugged it, and it worked but we did not understand why. But Ulno made some research and knew why it happened. With my curiosity, I found the solution.
 * Stijn had a problem in NODE red, he was trying many times to fix it. Then I came and looked at it and found the solution. 
+
+## Johanna
+I helped Ulrich with creating a Watch2gether room for the first lesson
