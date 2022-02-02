@@ -1,3 +1,5 @@
+The last lesson we all packed the sensors in the right boxes again.
+
 ## Stijn
 * The first lesson we helped Ulrich with starting the meeting and trying to do a hybrid lesson.
 * The third lesson we tried out jit.si and played around in it, and afterward we used it instead of google meet.
