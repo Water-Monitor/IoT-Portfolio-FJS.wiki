@@ -4,6 +4,7 @@ This lesson we worked on:
 * [Notificationsystem](Lesson-7-notificationsystem)
 * [Analog Touch Sensor](Analog-Touch-Sensor)
 
+
 ## Reflection Stijn
 This was a nice lesson. I really enjoyed the morning session with the LED buzzer and RGB. You can wake me up in the middle of the night to code some Node-Red and mess around with MQTT, it makes me really happy.
 
