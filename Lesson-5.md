@@ -3,7 +3,10 @@ This lesson we worked on:
 * [Automatic temperature based door opener](Lesson-5-Automatic-Temperature-Based-Door-Opener)
 
 ## Reflection Stijn
-TODO
+At first the relay did not work in our code. It worked out that I did not call the relay itself, the example did not include it either. 
+The wiring of the waterpump was also not clear for me and at the end the teacher helped Fadi and me with that. The dooropener, we made that work and it was so easy that I was even amazed that it already worked.
+
+The videos were really boring in my opinion. I would rather had had a slide with things that are important. It did not help that I was mentally tired and the voice of the video had a lot of 's'-sounds what really triggered me. Besides, the information in the video itself felt like he said something in a lot of words and sentences, which could have been told in one sentence. I would have skipped the videos or put on a video where they talk about something technical or theoretical rather than just the challenges of IoT.
 
 ## Reflection Fadi
 
