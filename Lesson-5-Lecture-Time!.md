@@ -1,3 +1,5 @@
+In the last part of the lesson, we watched videos and had to answer a few questions about IoT in general and different frameworks.
+
 ## **First Video:** Discussing the Challenges of IoT
 _What are the key challenges?_
 * All IoT systems have to work with each other. Therefor, integration is a huge challenge since there are already so many different kind of standard and levels.
@@ -37,3 +39,24 @@ _Example of available tools:_
 * samza
 * spark
 * storm
+
+
+***
+## Third Video: The available tools
+_Common features:_
+* Open Source
+* Connectivity
+* Web UI for visual coding
+* Deployable
+
+_Target audience:_
+* Developers, "for human beings", integration specialists
+
+_Advantages of each:_
+* **Kura:** Open Source, integration framework, best of breed ideas
+* **Apache camel:** Open Source, integrate with different technologies, leverage gateway kura
+* **Node-Red:** Open Source, interconnectable, great visual design, great for developing web ui, easy-to-start, use it everywhere, shareable
+
+_Disadvantages of each:_
+* **Kura  & apache camel:** not easy to set up, hard to use, needs configuration before starting
+* **Node-Red:** no binaries, you have to install runtime on the device, only good on raspberry pi, cannot do 'easily' powerful things.
