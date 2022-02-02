@@ -15,3 +15,6 @@ TODO COMMUNICATE WITH HARDWARE OVER MQTT
 ## Reflection Fadi
 
 In this lesson, we got a deeper view of IoTempower, in the lesson before we tried it out but I did not really understand the concept of IoTempower. The more I got to know how IoTempower worked the more I liked it actually, I think it's important to first learn the basics and how it works from the beginning because in IoTempower you only need to use prepared codes that do the job for you. Im looking forward to learn more about IoTempower.  
+
+## Reflection Johanna
+When we had to do the scaling&testing part, I was very overwhelmed. I was not really sure how to answer the questions and what my wishes could be, since I am not familiar with working on other frameworks. My horizon is (or was) very small, if it is about IoT. So, it felt more like forcing myself to find some answers that might not really fit. The start with iotempower was a bit overwhelming as well, but after doing the first steps on my own, I felt more self-assured. Overall, I don't want to return to iotempower anymore, after understanding it.
