@@ -13,3 +13,7 @@ The afternoon session was nice, but sometimes I felt a little bit clueless what 
 ## Reflection Fadi
 
 In this lesson I build a notification system that was really interesting to work with, I had difficulties solving it with the notification systems and how to set it up, I had to get help from Ulno, I got a really good explanation from Ulno not only how to build the system but also how IoTempower works wich made everything more clear to me. I learned also how it works with the unique key and how to set it up and I liked it. 
+
+## Reflection Johanna
+
+It took me some time to accomplish the tasks, that I was assigned to, and I definetely still needed some help from others to achieve the result. But after the lesson, I felt way more self-assured with iotempower and I think I might be ready for the smaller side-project. Though I realized, that I don't like node-red at all. I rather stick to iotempower now.
