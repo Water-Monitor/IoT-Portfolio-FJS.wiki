@@ -1,4 +1,4 @@
-In the very beginning of the lesson, we had to do some self-reflection about the previous lessons, our wishes for the last few lessons and so on... The following part sums up some of the feedback, that has been mentioned by everyone.
+In the very beginning of the lesson, we had to do some self-reflection about the previous lessons, our wishes for the last few lessons and so on... The following part sums up some of the feedback, that has been mentioned by everyone. It was the first preparation for IoTempower.
 
 ## Scaling & Testing
 _What are issues, that could come up in the future?_
