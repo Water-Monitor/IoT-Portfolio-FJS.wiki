@@ -10,7 +10,7 @@ It was refreshing to see that a lot of things that I have been using in the past
 
 The fact that there is also an observability pattern implemented gives space for more complex systems and specific implementations. I think the system could be implemented in companies as well as for schools. Even only with the Accesspoint and MQTT-broker for example is it already totally worth it to implement it in your company.
 
-TODO COMMUNICATE WITH HARDWARE OVER MQTT
+Besides the fact that I could not really work by myself, because of the naming conflicts in the beginning, when it worked, I was really happy. I love the fact how sensors talk with each other, it just makes me happy for some reason.
 
 ## Reflection Fadi
 
