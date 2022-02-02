@@ -16,4 +16,4 @@ In this lesson I build a notification system that was really interesting to work
 
 ## Reflection Johanna
 
-It took me some time to accomplish the tasks, that I was assigned to, and I definetely still needed some help from others to achieve the result. But after the lesson, I felt way more self-assured with iotempower and I think I might be ready for the smaller side-project. Though I realized, that I don't like node-red at all. I rather stick to iotempower now.
+It took me some time to accomplish the tasks, that I was assigned to, and I definetely still needed some help from others to achieve the result. But after the lesson, I felt way more self-assured with iotempower and I think I might be ready for the smaller side-project. Though I realized, that I don't like node-red at all. I rather stick to iotempower now. I wish we could have been a little bit  faster during the lesson, because we had to overwork quite a long time and packing things up took soooo long.
