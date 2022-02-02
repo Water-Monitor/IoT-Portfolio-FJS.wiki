@@ -21,3 +21,27 @@ What do we want for iotempower?
 * support power savings
 * how many messages have been sent (system overview)
 * works offline
+
+
+***
+## IotEmpower-Start
+First, we had to research on some commands of iotempower:
+
+* Iot exec acesspoint/ acesspoint = meant for the main laptop, creates acesspoints which can be connected with the other laptops
+* Iot menu: gets you to the deploy, adopt etc. function faster
+* Iot upgrade/ install: update iotempower or freshly reinstall it
+* Console serial = Serial Monitor in Arduino
+* Adopt: another way to flash stuff
+* Deploy = flashing
+* mqtt_broker : start mosquitto 
+* mqtt_listen: subscribes to topics
+* mqtt_send: publishes to certain topics
+* Iot doc server: start a webserver with port 8001, will also show you all command helps
+
+In the next task, we were supposed to research on a few sensores in the iot doc serve. These will be needed if we want to code in the setup.ccp files and use the sensores. Thanks to these 'commands', we only need one line of a code to get to great results.
+* Rfid reader: mfrc522, name can be addressed via MQTT, 
+* PWM: pulse with modulation, (name, pin, frequency)
+* Servo motor: creates a new servo motor controller, (name, pin, min_us, max_us, turn_time_ns)
+* ultra sonic distance: create a new HC-SR04 or RCWL-1601, name, trigger_pin, echo_pin, timeout_us
+* rgb_single: name, pin_r, pin_g, pin_b, invert=false
+
