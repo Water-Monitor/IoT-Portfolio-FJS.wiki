@@ -38,8 +38,8 @@ It should now display the message on the monitor.
 
 If you change the topics name into "temp" like before, it will be connected to the node-red. However, the relay won't switch if the temperature gets colder. Changing the topic into "onof", which already existis in node-red, gets 0&1 information to the switch. Therefore, the node-red switch and the relay switch will both work at the same time.
 
-
-
+## OLED example
+In this task, we were supposed to add a OLED screen to our system. However, this has been only accomplished by Fadi and Stijn and was for the others more an optional task. I (Johanna) started pluggin it into the laptop but haven't finished the example ever.
 
 
 ## Reflection Stijn
