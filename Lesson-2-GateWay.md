@@ -38,7 +38,7 @@ When we hosted it I could not see it between my wificonnections. Two days later,
 * Delete everything again and re-do it
 * Use 'bash run' in the terminal to run the program
 
-## Let's connect our linux with hardware!
+## Let's connect our Linux with hardware!
 * Connect to a wifi
 * Go to the path 'home/iot/etc/iot.config.example'
 * Copy past it, rename it exactly the same except without '.example' at the end
@@ -46,4 +46,8 @@ When we hosted it I could not see it between my wificonnections. Two days later,
 * Create wifi name 'iotjs'
 * And a password 'internetofthings7'
 * And realize that nothing happens
-Conclusion at the end of the lesson: DELL laptops do not have the qualifications for creating wifis. We could  change our plans and switch back to raspberry pi for real.
+The conclusion at the end of the lesson: DELL laptops do not have the qualifications for creating wifis. We could change our plans and switch back to raspberry pi for real.
+
+# Fadi
+
+We started the computer and then deactivated it using F2. Then restart the computer after unplugging the USB cable. After everything was resolved, we proceeded to the next stage, which was to install Linux and the IoT component. We had an issue accessing it but with the help of the IT department, we managed to succeed with the implementation.
